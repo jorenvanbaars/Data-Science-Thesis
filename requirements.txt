@@ -1,0 +1,23 @@
+# Core
+numpy==1.26.4
+pandas==2.2.2
+
+# Visualization
+matplotlib==3.10.1
+seaborn==0.13.2
+
+# Machine Learning
+shap==0.43.0
+catboost==1.2.8
+xgboost==1.7.6
+scikit-learn==1.6.1
+optuna==4.5.0
+
+# Statistics
+statsmodels==0.14.2
+scipy==1.13.1
+pyreadstat==1.3.1
+missforest==4.2.3
+
+# Utilities
+Pillow==11.1.0
